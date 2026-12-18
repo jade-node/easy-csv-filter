@@ -1,0 +1,13 @@
+# jade-node local ignores (4c4163)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+.ruff_cache/
+.mypy_cache/
+*.log
